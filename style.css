@@ -1,0 +1,12 @@
+.wrapp{
+    width: 90%;
+    margin: 0 auto;
+    border: 1px solid red;
+
+}
+
+.about{
+    background-color: #e91e63;
+    border: 1px solid red;
+    color: white;
+}
